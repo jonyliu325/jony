@@ -1,0 +1,262 @@
+﻿
+
+===== 1. å¼‚å¸¸äº‹ä»¶æ€»è§ˆ =====
+
+CreatedTime          FullFormattedMessage                                                                                                                                                               
+-----------          --------------------                                                                                                                                                               
+5/26/2026 2:03:48 AM The vSphere HA availability state of the host 10.230.129.144 in cluster in BEI-Cluster in BEI_Datacenter_China has changed to Unreachable                                          
+5/26/2026 2:03:56 AM vSphere HA detected a possible host failure of host 10.230.129.144 in cluster BEI-Cluster in datacenter BEI_Datacenter_China                                                       
+5/26/2026 2:03:56 AM The vSphere HA availability state of the host 10.230.129.144 in cluster in BEI-Cluster in BEI_Datacenter_China has changed to Host Failed                                          
+5/26/2026 2:03:56 AM Alarm 'vSphere HA host status' on 10.230.129.144 changed from Green to Red                                                                                                         
+5/26/2026 2:04:07 AM Alarm 'Virtual machine memory usage' on NGBVSTPA1new changed from Green to Yellow                                                                                                  
+5/26/2026 2:04:08 AM vSphere HA initiated a failover action on 12 virtual machines in cluster BEI-Cluster in datacenter BEI_Datacenter_China                                                            
+5/26/2026 2:04:08 AM Alarm 'vSphere HA failover in progress' on BEI-Cluster changed from Green to Yellow                                                                                                
+5/26/2026 2:04:25 AM vSphere HA restarted virtual machine BEIVSWESDBDEV2 on host 10.230.129.145 in cluster BEI-Cluster                                                                                  
+5/26/2026 2:04:25 AM Alarm 'vSphere HA virtual machine failover failed' on BEIVSWESDBDEV2 changed from Gray to Green                                                                                    
+5/26/2026 2:04:25 AM vSphere HA restarted virtual machine BEIVSMONGO1 on host 10.230.129.38 in cluster BEI-Cluster                                                                                      
+5/26/2026 2:04:25 AM Alarm 'vSphere HA virtual machine failover failed' on BEIVSMONGO1 changed from Gray to Green                                                                                       
+5/26/2026 2:04:25 AM vSphere HA restarted virtual machine BEIVSWESRedis1 on host 10.230.129.145 in cluster BEI-Cluster                                                                                  
+5/26/2026 2:04:26 AM vSphere HA restarted virtual machine BEIDPPROXY1 on host 10.230.129.38 in cluster BEI-Cluster                                                                                      
+5/26/2026 2:04:26 AM Alarm 'vSphere HA virtual machine failover failed' on BEIDPPROXY1 changed from Gray to Green                                                                                       
+5/26/2026 2:04:26 AM vSphere HA restarted virtual machine BEIVSiPAPP1 on host 10.230.129.37 in cluster BEI-Cluster                                                                                      
+5/26/2026 2:04:26 AM vSphere HA restarted virtual machine BEIVSATF1 on host 10.230.129.37 in cluster BEI-Cluster                                                                                        
+5/26/2026 2:04:28 AM vSphere HA restarted virtual machine AZRCNN3AVE1PROXY-BEI on host 10.230.129.38 in cluster BEI-Cluster                                                                             
+5/26/2026 2:04:29 AM vSphere HA restarted virtual machine BEIVSWESAPP1 on host 10.230.129.37 in cluster BEI-Cluster                                                                                     
+5/26/2026 2:04:29 AM vSphere HA restarted virtual machine BEIVSWESDB1 on host 10.230.129.37 in cluster BEI-Cluster                                                                                      
+5/26/2026 2:04:29 AM vSphere HA restarted virtual machine BEIVSAGV4 on host 10.230.129.145 in cluster BEI-Cluster                                                                                       
+5/26/2026 2:04:30 AM vSphere HA restarted virtual machine BEIVSiPAPP3 on host 10.230.129.38 in cluster BEI-Cluster                                                                                      
+5/26/2026 2:04:32 AM vSphere HA detected that host 10.230.129.144 is in a different network partition than the master BEI-Cluster in BEI_Datacenter_China                                               
+5/26/2026 2:04:32 AM The vSphere HA availability state of the host 10.230.129.144 in cluster in BEI-Cluster in BEI_Datacenter_China has changed to Partitioned from Master                              
+5/26/2026 2:04:37 AM vSphere HA completed a virtual machine failover action in cluster BEI-Cluster in datacenter BEI_Datacenter_China                                                                   
+5/26/2026 2:04:37 AM Alarm 'vSphere HA failover in progress' on BEI-Cluster changed from Yellow to Green                                                                                                
+5/26/2026 2:04:47 AM vSphere HA detected a possible host failure of host 10.230.129.144 in cluster BEI-Cluster in datacenter BEI_Datacenter_China                                                       
+5/26/2026 2:04:47 AM The vSphere HA availability state of the host 10.230.129.144 in cluster in BEI-Cluster in BEI_Datacenter_China has changed to Host Failed                                          
+5/26/2026 2:04:53 AM vSphere HA restarted virtual machine BEIVSSQL1 on host 10.230.129.145 in cluster BEI-Cluster                                                                                       
+5/26/2026 2:04:53 AM vCLS-4c4c4544-0046-4a10-8035-c8c04f314834 on host 10.230.129.144 in BEI_Datacenter_China is disconnected                                                                           
+5/26/2026 2:04:53 AM BEIVSJKS1 - Powered Off@2026-04-01 on host 10.230.129.144 in BEI_Datacenter_China is disconnected                                                                                  
+5/26/2026 2:04:53 AM BEIVSSQL1 on host 10.230.129.144 in BEI_Datacenter_China is disconnected                                                                                                           
+5/26/2026 2:04:53 AM Host 10.230.129.144 in BEI_Datacenter_China is not responding                                                                                                                      
+5/26/2026 2:04:53 AM Alarm 'Host memory usage' on 10.230.129.144 changed from Green to Gray                                                                                                             
+5/26/2026 2:04:53 AM Alarm 'Host connection and power state' on 10.230.129.144 changed from Green to Red                                                                                                
+5/26/2026 2:04:53 AM Alarm 'Host CPU usage' on 10.230.129.144 changed from Green to Gray                                                                                                                
+5/26/2026 2:04:53 AM Alarm 'Alarm - Host Connection Lost' on 10.230.129.144 changed from Green to Yellow                                                                                                
+5/26/2026 2:04:53 AM Alarm 'Alarm - Host Connection Lost' on 10.230.129.144 triggered an action                                                                                                         
+5/26/2026 2:04:53 AM Alarm 'Host connection failure' on 10.230.129.144 triggered by event 685421397 'Host 10.230.129.144 in BEI_Datacenter_China is not responding'                                     
+5/26/2026 2:04:53 AM Alarm 'Host connection failure' on 10.230.129.144 triggered an action                                                                                                              
+5/26/2026 2:04:53 AM Alarm 'Host connection failure' on 10.230.129.144 triggered an action                                                                                                              
+5/26/2026 2:04:53 AM Alarm 'Host connection failure': an SNMP trap for entity 10.230.129.144 was sent                                                                                                   
+5/26/2026 2:04:54 AM Alarm 'Alarm - Host Connection Lost' on 10.230.129.144 sent email to jonyliu@borgwarner.com                                                                                        
+5/26/2026 2:04:54 AM Alarm 'Host connection failure' on 10.230.129.144 sent email to jonyliu@borgwarner.com                                                                                             
+5/26/2026 2:05:06 AM vSphere HA agent on 10.230.129.38 in cluster BEI-Cluster in BEI_Datacenter_China cannot reach some management network addresses of other hosts:  10.230.129.144:10.230.129.144     
+5/26/2026 2:05:09 AM vSphere HA agent on 10.230.129.37 in cluster BEI-Cluster in BEI_Datacenter_China cannot reach some management network addresses of other hosts:  10.230.129.144:10.230.129.144     
+5/26/2026 2:05:29 AM Alarm 'Virtual machine memory usage' on BEIVSMONGO1 changed from Gray to Green                                                                                                     
+5/26/2026 2:05:29 AM Alarm 'Virtual machine CPU usage' on BEIDPPROXY1 changed from Gray to Green                                                                                                        
+5/26/2026 2:05:29 AM Alarm 'Virtual machine memory usage' on AZRCNN3AVE1PROXY-BEI changed from Gray to Green                                                                                            
+5/26/2026 2:05:29 AM Alarm 'Virtual machine memory usage' on BEIDPPROXY1 changed from Gray to Green                                                                                                     
+5/26/2026 2:05:29 AM Alarm 'Virtual machine CPU usage' on BEIVSMONGO1 changed from Gray to Green                                                                                                        
+5/26/2026 2:05:29 AM Alarm 'Virtual machine CPU usage' on AZRCNN3AVE1PROXY-BEI changed from Gray to Green                                                                                               
+5/26/2026 2:05:31 AM Alarm 'Virtual machine memory usage' on BEIVSWESDBDEV2 changed from Gray to Green                                                                                                  
+5/26/2026 2:05:31 AM Alarm 'Virtual machine memory usage' on BEIVSWESRedis1 changed from Gray to Green                                                                                                  
+5/26/2026 2:05:31 AM Alarm 'Virtual machine CPU usage' on BEIVSWESDBDEV2 changed from Gray to Green                                                                                                     
+5/26/2026 2:05:31 AM Alarm 'Virtual machine CPU usage' on BEIVSWESRedis1 changed from Gray to Green                                                                                                     
+5/26/2026 2:05:31 AM Alarm 'Virtual machine CPU usage' on BEIVSAGV4 changed from Gray to Green                                                                                                          
+5/26/2026 2:05:31 AM Alarm 'Virtual machine memory usage' on BEIVSAGV4 changed from Gray to Green                                                                                                       
+5/26/2026 2:05:34 AM Alarm 'Virtual machine memory usage' on BEIVSiPAPP1 changed from Gray to Green                                                                                                     
+5/26/2026 2:05:34 AM Alarm 'Virtual machine memory usage' on BEIVSATF1 changed from Gray to Green                                                                                                       
+5/26/2026 2:05:34 AM Alarm 'Virtual machine CPU usage' on BEIVSiPAPP1 changed from Gray to Green                                                                                                        
+5/26/2026 2:05:34 AM Alarm 'Virtual machine CPU usage' on BEIVSWESAPP1 changed from Gray to Green                                                                                                       
+5/26/2026 2:05:34 AM Alarm 'Virtual machine CPU usage' on BEIVSATF1 changed from Gray to Green                                                                                                          
+5/26/2026 2:05:34 AM Alarm 'Virtual machine memory usage' on BEIVSWESAPP1 changed from Gray to Green                                                                                                    
+5/26/2026 2:05:34 AM Alarm 'Virtual machine memory usage' on BEIVSWESDB1 changed from Gray to Green                                                                                                     
+5/26/2026 2:05:34 AM Alarm 'Virtual machine CPU usage' on BEIVSWESDB1 changed from Gray to Green                                                                                                        
+5/26/2026 2:05:38 AM Alarm 'Virtual machine memory usage' on BEIVSiPAPP3 changed from Gray to Green                                                                                                     
+5/26/2026 2:05:38 AM Alarm 'Virtual machine CPU usage' on BEIVSiPAPP3 changed from Gray to Green                                                                                                        
+5/26/2026 2:06:00 AM Alarm 'Virtual machine memory usage' on BEIVSSQL1 changed from Gray to Green                                                                                                       
+5/26/2026 2:06:00 AM Alarm 'Virtual machine CPU usage' on BEIVSSQL1 changed from Gray to Green                                                                                                          
+5/26/2026 2:07:14 AM vCLS-4c4c4544-0033-3110-8035-b4c04f344633 on 10.230.129.37 in BEI_Datacenter_China has powered on                                                                                  
+5/26/2026 2:07:14 AM Alarm 'vSphere HA virtual machine failover failed' on vCLS-4c4c4544-0033-3110-8035-b4c04f344633 changed from Gray to Green                                                         
+5/26/2026 2:08:06 AM Alarm 'Virtual Machine Tier 1 High Bandwidth Usage' on vCLS-4c4c4544-0033-3110-8035-b4c04f344633 changed from Gray to Green                                                        
+5/26/2026 2:08:14 AM Alarm 'Virtual machine memory usage' on vCLS-4c4c4544-0033-3110-8035-b4c04f344633 changed from Gray to Green                                                                       
+5/26/2026 2:08:14 AM Alarm 'Virtual machine CPU usage' on vCLS-4c4c4544-0033-3110-8035-b4c04f344633 changed from Gray to Green                                                                          
+5/26/2026 2:09:15 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:09:15 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:09:15 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:09:15 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:09:18 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:09:18 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:09:18 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:09:18 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:11:03 AM Changed custom field com.vmware.vsan.clusterstate on NBE-VxRailCluster in NBE_Datacenter_China from 'H4sIAGZiFGoC/41VS3PaMBD+KxnujsHg8BjHh6Y5MJM0TEg7va6ldVBrSxpJhtBf3/UDg8E0vXj2+W
+                     nfjlTy62aLxgoll/x+YNCi2SIf3HzkmbSLDyvuBxvn9ML3d7vd7W58q8y7HwyHI//n89OabTAHT0jrQDI8evHPvRrj+0Fh5GJrQR68tyIPwkZckiS3YuH2Gu8HlWDxg6wfssI6NKsydiL42oHDQRy9o0QDrsqn80IFFQfDyD81iaMta6Aur
+                     W/qRxv9g8p14fAVrSoMJRtzlYOQHguHw2A8ifwWiUApwkcJSYZ9QThTIJkfbWqHxvt7IfqcwmA6ncxD5o0QU28YpKk3HYehh2w0xYAHfDbnNegJThxxcPCYpoIJlGz/oGQq3nvQI4680IdwUsgsRdiREdsD1TwgmdnrsqIHKbaSM8xLRQN8
+                     AUGzuJdsqbR9Erlwl+KYennCnTIdD2GZFde70QR2akXxfziUlP8Bg/YEmXtFDcK8iZx6fEevX0ojLmwJsRblpAB/Ugwy4fZtSa+oqWCl/IE6p3Lxh+Z5B/qlgm/G5R8GUQbmHdcEhU3v14XWyhxcr6ojbRQwJ7YUTAJZucNLmapDNLzzNFX
+                     FbajEG5XxeEzZH7nIvwbEQAOjBF+rw1IvXaXYKEuFSwqR8bcWhypJYSHNca+62pIXvSZI7HPqVUf+1Rj88y7TZfhW5PGoPhIlGWk0qaXNbue6tzCUfioy/P8LJowrIHsGthESv2JKX76qQdYa2aCF7L1iAHc8hFngjdhs5k1CDt4s5GNvzK
+                     eTZD6CMAFe9aRGiFu6pLoJFTIH3c3uuKoVF/kdm7LIX8BiRiGvDKZoaKUxzuj8li3LEGxz3HqsIsNzaDeZ6LPrcCqquYNxjs4IZg9skw9tPRRu86Z+o4wnozCdz4KhN0vSqTeZYOLN04B5LMB5Ekb+0bKtR3k1zpCrFtCcCIbnTe/UpQywx
+                     7a8ZUv5ZkBa4S6Pmv+Jvqzb6hnzT58+N9RqR3td/gTjikT+IinNo7T+J9nzip9Jq5sW/wVq5Z9gFwgAAA==' to 'H4sIALeQFGoC/41VS3PaMBD+KxnujsHg8BjHh6Y5MJM0TEg7va6ldVBrSxpJhtBf3/UDg8E0vXj2+WnfjlTy62aLxg
+                     oll/x+YNCi2SIf3HzkmbSLDyvuBxvn9ML3d7vd7W58q8y7HwyHI//n89OabTAHT0jrQDI8evHPvRrj+0Fh5GJrQR68tyIPwkZckiS3YuH2Gu8HlWDxg6wfssI6NKsydiL42oHDQRy9o0QDrsqn80IFFQfDyD81iaMta6AurW/qRxv9g8p14
+                     fAVrSoMJRtzlYOQHguHw2A8ifwWiUApwkcJSYZ9QThTIJkfbWqHxvt7IfqcwmA6ncxD5o0QU28YpKk3HYehh2w0xYAHfDbnNegJThxxcPCYpoIJlGz/oGQq3nvQI4680IdwUsgsRdiREdsD1TwgmdnrsqIHKbaSM8xLRQN8AUGzuJdsqbR9
+                     Erlwl+KYennCnTIdD2GZFde70QR2akXxfziUlP8Bg/YEmXtFDcK8iZx6fEevX0ojLmwJsRblpAB/Ugwy4fZtSa+oqWCl/IE6p3Lxh+Z5B/qlgm/G5R8GUQbmHdcEhU3v14XWyhxcr6ojbRQwJ7YUTAJZucNLmapDNLzzNFXFbajEG5XxeEz
+                     ZH7nIvwbEQAOjBF+rw1IvXaXYKEuFSwqR8bcWhypJYSHNca+62pIXvSZI7HPqVUf+1Rj88y7TZfhW5PGoPhIlGWk0qaXNbue6tzCUfioy/P8LJowrIHsGthESv2JKX76qQdYa2aCF7L1iAHc8hFngjdhs5k1CDt4s5GNvzKeTZD6CMAFe9a
+                     RGiFu6pLoJFTIH3c3uuKoVF/kdm7LIX8BiRiGvDKZoaKUxzuj8li3LEGxz3HqsIsNzaDeZ6LPrcCqquYNxjs4IZg9skw9tPRRu86Z+o4wnozCdz4KhN0vSqTeZYOLN04B5LMB5Ekb+0bKtR3k1zpCrFtCcCIbnTe/UpQywx7a8ZUv5ZkBa4
+                     S6Pmv+Jvqzb6hnzT58+N9RqR3td/gTjikT+IinNo7T+J9nzip9Jq5sW/wVq5Z9gFwgAAA=='                                                                                                           
+5/26/2026 2:11:03 AM Changed custom field com.vmware.vsan.clustermetroconfig on NBE-VxRailCluster in NBE_Datacenter_China from 'H4sIAGZiFGoC/4WPMQ+CMBBG/4rpLkWMS1NYmExkMjGuBQ6oKVfSKwX/vUgwxsnt8vLel5y0
+                     5WMXwJG2eK5T5oDABajZbu4NkphJp6zzfhCcT9MUTcfIupYncXzg9+JyrTro1V4jeYUVfKv6f7XJKRsdikAKP3XQfXLa8PtcOGnhnwOkbAXitti5GcmDK8A7m1tsdMsyCahKA/XP8jqRNcoQSL4JmeTL49kL0Df4Bv4AAAA=' to 'H4sIA
+                     LeQFGoC/4WPMQ+CMBBG/4rpLkWMS1NYmExkMjGuBQ6oKVfSKwX/vUgwxsnt8vLel5y05WMXwJG2eK5T5oDABajZbu4NkphJp6zzfhCcT9MUTcfIupYncXzg9+JyrTro1V4jeYUVfKv6f7XJKRsdikAKP3XQfXLa8PtcOGnhnwOkbAXitti5
+                     GcmDK8A7m1tsdMsyCahKA/XP8jqRNcoQSL4JmeTL49kL0Df4Bv4AAAA='                                                                                                                          
+5/26/2026 2:11:03 AM Changed custom field com.vmware.vsan.hosts on NBE-VxRailCluster in NBE_Datacenter_China from 'H4sIAGZiFGoC/4WPvQ6CMBSFX4XcWWgBcWgou4lOLibGAeEGauSW9FaKby+DCWFyPD/fSU5pH89oQsfG0rHV4
+                     JDRTdhCNA8vYjWz0dB7PyohQghJyBPrOpFJmYrr+XRpehzq2BD7mhpcqfY/9StreDtSE9e0GGyU/4yoYVlQ7J2hDqob9JZ9XEiZ7XPYRas8pBtZyG2aw70Uy8HqC2zUmZXmAAAA' to 'H4sIALeQFGoC/4WPvQ6CMBSFX4XcWWgBcWgou4
+                     lOLibGAeEGauSW9FaKby+DCWFyPD/fSU5pH89oQsfG0rHV4JDRTdhCNA8vYjWz0dB7PyohQghJyBPrOpFJmYrr+XRpehzq2BD7mhpcqfY/9StreDtSE9e0GGyU/4yoYVlQ7J2hDqob9JZ9XEiZ7XPYRas8pBtZyG2aw70Uy8HqC2zUmZXmA
+                     AAA'                                                                                                                                                                               
+5/26/2026 2:11:03 AM Changed custom field com.vmware.vsan.clustermembers on NBE-VxRailCluster in NBE_Datacenter_China from 'H4sIAGZiFGoC/4XTS08bMRAH8K+C9pxN5uEZ2ylB8r6kSu2pl0qIg/dFUsEGZQNpv30dqAQVoj3a
+                     sj3++T++3Lc/Lp6Gw7zbT5/7TXYY5uHwNPTZxc/7u2le/5x3m2x7PD6sV6vT6bQ88XJ/uF0RAK6+f/3yrdsO9zHfTfMxTt3wuqv//64/izfZ42FaP81xShPzbn389TBssnTCej4edtNtdnV9nY0uOtcqALUkYtyorTUcuWOIJAZZrO3ISLb
+                     Itvv5mEtaKfBJLaKw73ML2OegDnPqBpejIR5pNB0zZIvj4XFYpCLnO1ygpyWqW+ISs8X0eHd3c7O4zuZtKqNrS9KAFmwdeReC1hwIAmPlGsPsSq0asSVWrBKoBimBKm+4pCoUUroiez5MCVUGjaJo3diPrvcQrXZnjPOMfSt9a7R7i1F+xn
+                     TGSM6jwVypxbwly68YCx9jzHtMurx1pk4Vg68MSOEL8N41nKoBuSKo8cSV9YVBqIJpKrWWCx/EB2DvXjBkHAKRRRnHPlJKpOs8Jt0wSo/j4KBjEta/MPiM0fRmOQ22zVOqmFsjwysm/gND7zGMQaSQYACp9jVWxqWRU/KaEoOmrhpfVFhK0
+                     aCpIIUYWJsAtfralKV5wYDT1ow9+H6kc0+RujjaLrYRXXt+dlYfTbRvMeYlGcEIOWvCyND5nGL7JpnWfYzh9xhvAjSpw6qyCmixqFM6RIwajIambAKxLV3trJWGCu9SGlJrXYj1qbXAJ8zN5Sr97Kvf10SnCt8DAAA=' to 'H4sIALeQFG
+                     oC/4WTS2sbMRSF/0qYtce+D90ryY0DmhcU2lU3hZCF5hW7JOPgceL031duCkkJaZcSujrn0zm63Lc/Lp6Gw7zbT5/7TXYY5uHwNPTZxfP93TSvn+fdJtsejw/r1ep0Oi1PvNwfblcEgKvvX79867bDfcx303yMUze8TvX/n/pzeJM9Hqb10
+                     xyntDHv1sefD8MmSzes5+NhN91mV9fXGThtzdiD70dCFkvq4mi72EZ0LY8GWX000WaLbLufj7kAkOFPahEFI+Ssts1l6HxOseUcDfFIo+laB9nieHgcFknk7OECPS1R3RKXnC2mx7u7m5vFdTZvI4muvQnQkHdVWQW0WNQGhIhRg9HQlE0g
+                     tqWrnbXSUOEdsJda60KsJ1Tw2e/LyDgEIosyjn0k7rjrPA4ah1F6HAcHHZOwvoVR/A2jhjmnIcFQS5hbI8MrTISPYeg9DGMQKSQYQKp9jZVxaeWUvDag0NRV44sKSykaNBWAFoG1CVCrr01ZmheY0UXnWk0WWxIxbtTWGo4JCpKKOYdlOzL
+                     yFkbgJRn2fW4B+xzUYU7d4F5hmD+GwfcwliSZLti6FE8IWnMgCIyVa9KTuVKrRmyJFasEqkFKoMobLqkKhZSueIHRlJKkIETRurEfXe8hWu3OMM4z9q30rdHur2ReatYZI/m5iblSi3lL9k3N7D+SMe9hknnrTJ0Ug69SxQpfgPeu4aQG5I
+                     qgxhNX1hcGoQqmqdRaLnwQH1LlXIK5uVyln331C79A1OrfAwAA'                                                                                                                                
+5/26/2026 2:19:41 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:19:42 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:19:42 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:19:42 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:19:45 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:19:45 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:19:45 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:19:46 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:21:18 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:21:19 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:21:19 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:21:19 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:21:21 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:21:22 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:21:22 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:21:22 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:27:04 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:27:04 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:27:04 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:27:04 AM Task: Refresh hardware information                                                                                                                                                 
+5/26/2026 2:27:06 AM Alarm 'Virtual machine CPU usage' on NGBVSMOT2 changed from Green to Yellow                                                                                                        
+5/26/2026 2:27:08 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:27:08 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:27:08 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+5/26/2026 2:27:08 AM Hardware Sensor Status: Processor Green, Memory Green, Fan Green, Voltage Green, Temperature Green, Power Green, System Board Green, Battery Green, Storage Green, Other Green     
+
+
+
+
+===== 2. æŒ‡å®š Host ç›¸å…³äº‹ä»¶ =====
+
+CreatedTime          FullFormattedMessage                                                                                                                                                               
+-----------          --------------------                                                                                                                                                               
+5/26/2026 2:01:47 AM Guest operation Read Environment Variables. performed on Virtual machine BEIVSiPAPP1.                                                                                              
+5/26/2026 2:01:49 AM Guest operation Start Program performed on Virtual machine BEIVSiPAPP1.                                                                                                            
+5/26/2026 2:01:53 AM Guest operation List Processes performed on Virtual machine BEIVSiPAPP1.                                                                                                           
+5/26/2026 2:01:58 AM Guest operation List Processes performed on Virtual machine BEIVSiPAPP1.                                                                                                           
+5/26/2026 2:02:00 AM Guest operation Initiate File Transfer From Guest performed on Virtual machine BEIVSiPAPP1.                                                                                        
+5/26/2026 2:03:48 AM The vSphere HA availability state of the host 10.230.129.144 in cluster in BEI-Cluster in BEI_Datacenter_China has changed to Unreachable                                          
+5/26/2026 2:03:56 AM The vSphere HA availability state of the host 10.230.129.144 in cluster in BEI-Cluster in BEI_Datacenter_China has changed to Host Failed                                          
+5/26/2026 2:03:56 AM vSphere HA detected a possible host failure of host 10.230.129.144 in cluster BEI-Cluster in datacenter BEI_Datacenter_China                                                       
+5/26/2026 2:03:56 AM Alarm 'vSphere HA host status' on 10.230.129.144 changed from Green to Red                                                                                                         
+5/26/2026 2:03:56 AM Relocating BEIVSJKS1 - Powered Off@2026-04-01 from 10.230.129.144, BEI-UNITY-Datastore2 in BEI_Datacenter_China to 10.230.129.145, BEI-UNITY-Datastore2 in BEI_Datacenter_China    
+5/26/2026 2:04:25 AM Alarm 'vSphere HA virtual machine failover failed' on BEIVSWESDBDEV2 changed from Gray to Green                                                                                    
+5/26/2026 2:04:25 AM Alarm 'vSphere HA virtual machine failover failed' on BEIVSMONGO1 changed from Gray to Green                                                                                       
+5/26/2026 2:04:26 AM Alarm 'vSphere HA virtual machine failover failed' on BEIDPPROXY1 changed from Gray to Green                                                                                       
+5/26/2026 2:04:32 AM The vSphere HA availability state of the host 10.230.129.144 in cluster in BEI-Cluster in BEI_Datacenter_China has changed to Partitioned from Master                              
+5/26/2026 2:04:32 AM vSphere HA detected that host 10.230.129.144 is in a different network partition than the master BEI-Cluster in BEI_Datacenter_China                                               
+5/26/2026 2:04:47 AM The vSphere HA availability state of the host 10.230.129.144 in cluster in BEI-Cluster in BEI_Datacenter_China has changed to Host Failed                                          
+5/26/2026 2:04:47 AM vSphere HA detected a possible host failure of host 10.230.129.144 in cluster BEI-Cluster in datacenter BEI_Datacenter_China                                                       
+5/26/2026 2:04:53 AM vCLS-4c4c4544-0046-4a10-8035-c8c04f314834 on host 10.230.129.144 in BEI_Datacenter_China is disconnected                                                                           
+5/26/2026 2:04:53 AM BEIVSSQL1 on host 10.230.129.144 in BEI_Datacenter_China is disconnected                                                                                                           
+5/26/2026 2:04:53 AM Host 10.230.129.144 in BEI_Datacenter_China is not responding                                                                                                                      
+5/26/2026 2:04:53 AM BEIVSJKS1 - Powered Off@2026-04-01 on host 10.230.129.144 in BEI_Datacenter_China is disconnected                                                                                  
+5/26/2026 2:04:53 AM Alarm 'Host memory usage' on 10.230.129.144 changed from Green to Gray                                                                                                             
+5/26/2026 2:04:53 AM Alarm 'Host connection and power state' on 10.230.129.144 changed from Green to Red                                                                                                
+5/26/2026 2:04:53 AM Alarm 'Host CPU usage' on 10.230.129.144 changed from Green to Gray                                                                                                                
+5/26/2026 2:04:53 AM Cannot synchronize host 10.230.129.144. An error occurred while communicating with the remote host.                                                                                
+5/26/2026 2:04:53 AM Alarm 'Alarm - Host Connection Lost' on 10.230.129.144 triggered an action                                                                                                         
+5/26/2026 2:04:53 AM Alarm 'Alarm - Host Connection Lost' on 10.230.129.144 changed from Green to Yellow                                                                                                
+5/26/2026 2:04:53 AM Alarm 'Host connection failure' on 10.230.129.144 triggered by event 685421397 'Host 10.230.129.144 in BEI_Datacenter_China is not responding'                                     
+5/26/2026 2:04:53 AM Alarm 'Host connection failure' on 10.230.129.144 triggered an action                                                                                                              
+5/26/2026 2:04:53 AM Alarm 'Host connection failure' on 10.230.129.144 triggered an action                                                                                                              
+5/26/2026 2:04:53 AM Alarm 'Host connection failure': an SNMP trap for entity 10.230.129.144 was sent                                                                                                   
+5/26/2026 2:04:54 AM Alarm 'Alarm - Host Connection Lost' on 10.230.129.144 sent email to jonyliu@borgwarner.com                                                                                        
+5/26/2026 2:04:54 AM Alarm 'Host connection failure' on 10.230.129.144 sent email to jonyliu@borgwarner.com                                                                                             
+5/26/2026 2:05:06 AM vSphere HA agent on 10.230.129.38 in cluster BEI-Cluster in BEI_Datacenter_China cannot reach some management network addresses of other hosts:  10.230.129.144:10.230.129.144     
+5/26/2026 2:05:09 AM vSphere HA agent on 10.230.129.37 in cluster BEI-Cluster in BEI_Datacenter_China cannot reach some management network addresses of other hosts:  10.230.129.144:10.230.129.144     
+5/26/2026 2:05:56 AM Cannot synchronize host 10.230.129.144. An error occurred while communicating with the remote host.                                                                                
+5/26/2026 2:05:56 AM Virtual machine BEIVSJKS1 - Powered Off@2026-04-01 relocated from 10.230.129.144, BEI-UNITY-Datastore2 in BEI_Datacenter_China to 10.230.129.145, BEI-UNITY-Datastore2 in          
+                     BEI_Datacenter_China                                                                                                                                                               
+5/26/2026 2:06:06 AM Cannot synchronize host 10.230.129.144. An error occurred while communicating with the remote host.                                                                                
+5/26/2026 2:06:06 AM Cannot synchronize host 10.230.129.144. An error occurred while communicating with the remote host.                                                                                
+5/26/2026 2:06:08 AM Cannot synchronize host 10.230.129.144. An error occurred while communicating with the remote host.                                                                                
+5/26/2026 2:09:12 AM Cannot synchronize host 10.230.129.144. An error occurred while communicating with the remote host.                                                                                
+5/26/2026 2:12:17 AM Cannot synchronize host 10.230.129.144. An error occurred while communicating with the remote host.                                                                                
+5/26/2026 2:15:21 AM Cannot synchronize host 10.230.129.144. An error occurred while communicating with the remote host.                                                                                
+5/26/2026 2:18:25 AM Cannot synchronize host 10.230.129.144. An error occurred while communicating with the remote host.                                                                                
+5/26/2026 2:21:30 AM Cannot synchronize host 10.230.129.144. An error occurred while communicating with the remote host.                                                                                
+5/26/2026 2:24:34 AM Cannot synchronize host 10.230.129.144. An error occurred while communicating with the remote host.                                                                                
+5/26/2026 2:27:38 AM Cannot synchronize host 10.230.129.144. An error occurred while communicating with the remote host.                                                                                
+
+
+
+
+===== 3. Host Down / Disconnect äº‹ä»¶ =====
+
+CreatedTime          FullFormattedMessage                                                                                                                                                          
+-----------          --------------------                                                                                                                                                          
+5/26/2026 2:03:56 AM vSphere HA detected a possible host failure of host 10.230.129.144 in cluster BEI-Cluster in datacenter BEI_Datacenter_China                                                  
+5/26/2026 2:03:56 AM The vSphere HA availability state of the host 10.230.129.144 in cluster in BEI-Cluster in BEI_Datacenter_China has changed to Host Failed                                     
+5/26/2026 2:04:25 AM Alarm 'vSphere HA virtual machine failover failed' on BEIVSWESDBDEV2 changed from Gray to Green                                                                               
+5/26/2026 2:04:25 AM Alarm 'vSphere HA virtual machine failover failed' on BEIVSMONGO1 changed from Gray to Green                                                                                  
+5/26/2026 2:04:26 AM Alarm 'vSphere HA virtual machine failover failed' on BEIDPPROXY1 changed from Gray to Green                                                                                  
+5/26/2026 2:04:47 AM vSphere HA detected a possible host failure of host 10.230.129.144 in cluster BEI-Cluster in datacenter BEI_Datacenter_China                                                  
+5/26/2026 2:04:47 AM The vSphere HA availability state of the host 10.230.129.144 in cluster in BEI-Cluster in BEI_Datacenter_China has changed to Host Failed                                     
+5/26/2026 2:04:53 AM vCLS-4c4c4544-0046-4a10-8035-c8c04f314834 on host 10.230.129.144 in BEI_Datacenter_China is disconnected                                                                      
+5/26/2026 2:04:53 AM Host 10.230.129.144 in BEI_Datacenter_China is not responding                                                                                                                 
+5/26/2026 2:04:53 AM BEIVSJKS1 - Powered Off@2026-04-01 on host 10.230.129.144 in BEI_Datacenter_China is disconnected                                                                             
+5/26/2026 2:04:53 AM BEIVSSQL1 on host 10.230.129.144 in BEI_Datacenter_China is disconnected                                                                                                      
+5/26/2026 2:04:53 AM Alarm 'Alarm - Host Connection Lost' on 10.230.129.144 triggered an action                                                                                                    
+5/26/2026 2:04:53 AM Alarm 'Alarm - Host Connection Lost' on 10.230.129.144 changed from Green to Yellow                                                                                           
+5/26/2026 2:04:53 AM Alarm 'Host connection failure' on 10.230.129.144 triggered by event 685421397 'Host 10.230.129.144 in BEI_Datacenter_China is not responding'                                
+5/26/2026 2:04:54 AM Alarm 'Alarm - Host Connection Lost' on 10.230.129.144 sent email to jonyliu@borgwarner.com                                                                                   
+5/26/2026 2:05:06 AM vSphere HA agent on 10.230.129.38 in cluster BEI-Cluster in BEI_Datacenter_China cannot reach some management network addresses of other hosts:  10.230.129.144:10.230.129.144
+5/26/2026 2:05:09 AM vSphere HA agent on 10.230.129.37 in cluster BEI-Cluster in BEI_Datacenter_China cannot reach some management network addresses of other hosts:  10.230.129.144:10.230.129.144
+
+
+
+
+===== 4. HA é‡å¯ VM äº‹ä»¶ =====
+
+CreatedTime          VM                   RestartedOnHost FullFormattedMessage                                                                                  
+-----------          --                   --------------- --------------------                                                                                  
+5/26/2026 2:04:25 AM BEIVSWESDBDEV2       10.230.129.145  vSphere HA restarted virtual machine BEIVSWESDBDEV2 on host 10.230.129.145 in cluster BEI-Cluster     
+5/26/2026 2:04:25 AM BEIVSMONGO1          10.230.129.38   vSphere HA restarted virtual machine BEIVSMONGO1 on host 10.230.129.38 in cluster BEI-Cluster         
+5/26/2026 2:04:25 AM BEIVSWESRedis1       10.230.129.145  vSphere HA restarted virtual machine BEIVSWESRedis1 on host 10.230.129.145 in cluster BEI-Cluster     
+5/26/2026 2:04:26 AM BEIDPPROXY1          10.230.129.38   vSphere HA restarted virtual machine BEIDPPROXY1 on host 10.230.129.38 in cluster BEI-Cluster         
+5/26/2026 2:04:26 AM BEIVSiPAPP1          10.230.129.37   vSphere HA restarted virtual machine BEIVSiPAPP1 on host 10.230.129.37 in cluster BEI-Cluster         
+5/26/2026 2:04:26 AM BEIVSATF1            10.230.129.37   vSphere HA restarted virtual machine BEIVSATF1 on host 10.230.129.37 in cluster BEI-Cluster           
+5/26/2026 2:04:28 AM AZRCNN3AVE1PROXY-BEI 10.230.129.38   vSphere HA restarted virtual machine AZRCNN3AVE1PROXY-BEI on host 10.230.129.38 in cluster BEI-Cluster
+5/26/2026 2:04:29 AM BEIVSWESAPP1         10.230.129.37   vSphere HA restarted virtual machine BEIVSWESAPP1 on host 10.230.129.37 in cluster BEI-Cluster        
+5/26/2026 2:04:29 AM BEIVSWESDB1          10.230.129.37   vSphere HA restarted virtual machine BEIVSWESDB1 on host 10.230.129.37 in cluster BEI-Cluster         
+5/26/2026 2:04:29 AM BEIVSAGV4            10.230.129.145  vSphere HA restarted virtual machine BEIVSAGV4 on host 10.230.129.145 in cluster BEI-Cluster          
+5/26/2026 2:04:30 AM BEIVSiPAPP3          10.230.129.38   vSphere HA restarted virtual machine BEIVSiPAPP3 on host 10.230.129.38 in cluster BEI-Cluster         
+5/26/2026 2:04:53 AM BEIVSSQL1            10.230.129.145  vSphere HA restarted virtual machine BEIVSSQL1 on host 10.230.129.145 in cluster BEI-Cluster          
+
+
+
+
+===== 5. HA é‡å¯ VM æ€»æ•° =====
+12
+
+===== 6. æŒ‰ç›®æ ‡ Host åˆ†å¸ƒ =====
+
+Name           Count
+----           -----
+10.230.129.37      4
+10.230.129.38      4
+10.230.129.145     4
+
+
+
